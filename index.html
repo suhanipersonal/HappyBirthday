@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday SOBI! 💖 2 December</title>
+  <meta name="description" content="A little birthday surprise made with love for Sobi — 2nd December.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-landing">
+
+  <!-- =========================================================================
+       🎵 SOOTHING BIRTHDAY INSTRUMENTAL SONG
+       Linked to your file: hbdinstru.mp3
+  ========================================================================= -->
+  <audio id="customBgAudio" src="hbdinstru.mp3" preload="auto" loop autoplay></audio>
+
+  <!-- Ambient Animated Canvases -->
+  <canvas id="ambientCanvas"></canvas>
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- Multi-Hue Aurora Orbs & Handcrafted Birthday Doodles in Background -->
+  <div class="background-aurora-container" aria-hidden="true">
+    <div class="aurora-orb orb-rose"></div>
+    <div class="aurora-orb orb-gold"></div>
+    <div class="aurora-orb orb-lavender"></div>
+    <div class="aurora-orb orb-peach"></div>
+    <div class="aurora-orb orb-cyan-glow"></div>
+
+    <!-- Floating Birthday Crafts & Doodles -->
+    <div class="doodle-layer" id="doodleLayer">
+      <svg class="craft-bunting" viewBox="0 0 1200 90" preserveAspectRatio="none">
+        <path d="M0,10 Q300,55 600,18 T1200,12" fill="none" stroke="rgba(247,92,130,0.22)" stroke-width="2.5" stroke-dasharray="6,5"/>
+        <polygon points="90,22 125,27 104,62" fill="rgba(255,183,197,0.45)"/>
+        <polygon points="210,33 245,35 225,70" fill="rgba(255,223,120,0.45)"/>
+        <polygon points="340,34 375,31 360,68" fill="rgba(232,215,255,0.5)"/>
+        <polygon points="480,25 515,21 500,58" fill="rgba(255,217,201,0.5)"/>
+        <polygon points="690,15 725,18 706,54" fill="rgba(255,183,197,0.45)"/>
+        <polygon points="830,22 865,24 845,60" fill="rgba(255,223,120,0.45)"/>
+        <polygon points="970,22 1005,19 990,56" fill="rgba(232,215,255,0.5)"/>
+        <polygon points="1095,15 1130,13 1114,50" fill="rgba(255,217,201,0.5)"/>
+      </svg>
+
+      <svg class="bg-doodle d-star-1" viewBox="0 0 64 64">
+        <path d="M32 6 L39 24 L58 24 L43 35 L48 54 L32 43 L16 54 L21 35 L6 24 L25 24 Z" fill="rgba(255,223,120,0.45)" stroke="rgba(245,176,65,0.45)" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>
+
+      <svg class="bg-doodle d-hat" viewBox="0 0 64 64">
+        <polygon points="32,10 14,54 50,54" fill="rgba(255,183,197,0.42)" stroke="rgba(247,92,130,0.38)" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="32" cy="9" r="5" fill="rgba(255,223,120,0.75)"/>
+        <path d="M21,38 Q32,33 43,38" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="bg-doodle d-heart-1" viewBox="0 0 64 64">
+        <path d="M32 54 C32 54 10 39 10 23 C10 15 17 10 24 10 C28.5 10 31 13 32 15 C33 13 35.5 10 40 10 C47 10 54 15 54 23 C54 39 32 54 32 54 Z" fill="rgba(255,133,162,0.3)" stroke="rgba(247,92,130,0.35)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="bg-doodle d-gift" viewBox="0 0 64 64">
+        <rect x="14" y="26" width="36" height="28" rx="5" fill="rgba(232,215,255,0.5)" stroke="rgba(180,140,220,0.45)" stroke-width="2.5"/>
+        <rect x="11" y="20" width="42" height="8" rx="3" fill="rgba(255,183,197,0.55)" stroke="rgba(247,92,130,0.4)" stroke-width="2"/>
+        <line x1="32" y1="20" x2="32" y2="54" stroke="rgba(247,92,130,0.4)" stroke-width="3"/>
+        <path d="M32 20 C25 10 18 14 24 20 M32 20 C39 10 46 14 40 20" fill="none" stroke="rgba(247,92,130,0.45)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="bg-doodle d-note" viewBox="0 0 64 64">
+        <path d="M24 46 V18 L48 13 V41" fill="none" stroke="rgba(247,92,130,0.32)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="19" cy="46" r="6" fill="rgba(255,183,197,0.5)" stroke="rgba(247,92,130,0.35)" stroke-width="2"/>
+        <circle cx="43" cy="41" r="6" fill="rgba(255,183,197,0.5)" stroke="rgba(247,92,130,0.35)" stroke-width="2"/>
+      </svg>
+
+      <svg class="bg-doodle d-cloud" viewBox="0 0 96 64">
+        <path d="M26 48 H70 C78 48 84 42 84 35 C84 28 79 23 72 22 C70 13 61 8 51 8 C39 8 30 16 29 27 C21 27 15 32 15 39 C15 44 20 48 26 48 Z" fill="rgba(255,255,255,0.58)" stroke="rgba(255,183,197,0.4)" stroke-width="2"/>
+      </svg>
+
+      <svg class="bg-doodle d-sparkle" viewBox="0 0 64 64">
+        <path d="M32 8 Q34 30 56 32 Q34 34 32 56 Q30 34 8 32 Q30 30 32 8 Z" fill="rgba(255,223,120,0.5)"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Warm Dawn Light Bloom Overlay (for smooth Dark -> Light transition) -->
+  <div class="dawn-bloom-overlay" id="dawnBloomOverlay"></div>
+
+  <!-- Cute Audio & Control Bar (Top Fixed) -->
+  <header class="top-nav">
+    <div class="nav-pill liquid-glass">
+      <div class="nav-brand">
+        <span class="pulsing-heart">💖</span>
+        <span class="brand-text">For Sobi • 2 Dec</span>
+      </div>
+      <div class="nav-actions">
+        <button id="musicToggleBtn" class="clay-icon-btn active" title="Play or pause song" aria-label="Toggle Background Music">
+          <span class="icon">🎵</span>
+          <span class="btn-label">Music: On 🎵</span>
+        </button>
+        <button id="sparkleToggleBtn" class="clay-icon-btn" title="Sparkle trail" aria-label="Toggle Sparkle Cursor">
+          <span class="icon">✨</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Chapter Progress Indicator -->
+    <nav class="chapter-dots" aria-label="Surprise Chapters">
+      <button class="dot active" data-step="0" title="Start"></button>
+      <button class="dot" data-step="1" title="Envelope"></button>
+      <button class="dot" data-step="2" title="In The Dark"></button>
+      <button class="dot" data-step="3" title="Happy Birthday"></button>
+      <button class="dot" data-step="4" title="Cut The Cake"></button>
+      <button class="dot" data-step="5" title="My Feelings"></button>
+      <button class="dot" data-step="6" title="Memories"></button>
+      <button class="dot" data-step="7" title="Your Surprises"></button>
+    </nav>
+  </header>
+
+  <!-- MAIN INTERACTIVE CONTAINER -->
+  <main class="experience-container">
+
+    <!-- ========================================================
+         PAGE 0: PLAYFUL ASK GATE WITH ANIMATED DUDU CHARACTER
+    ======================================================== -->
+    <section id="step0" class="page-section active">
+      <div class="ask-hero-card liquid-glass stagger-container">
+
+        <div class="badge-pill clay-badge stagger-item">
+          <span>🎀</span>
+          <span>Hey Sobi!</span>
+          <span>✨</span>
+        </div>
+
+        <!-- Animated Moving Dudu Doodle -->
+        <div class="dudu-stage stagger-item" id="duduStage">
+          <div class="dudu-speech-bubble" id="duduSpeech">
+            I made something for you... 🥺
+          </div>
+
+          <div class="dudu-character" id="duduCharacter">
+            <svg viewBox="0 0 200 190" class="dudu-svg">
+              <ellipse cx="100" cy="176" rx="52" ry="9" fill="rgba(247,92,130,0.16)"/>
+              <circle cx="58" cy="48" r="22" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+              <circle cx="58" cy="48" r="11" fill="#ffd1dc"/>
+              <circle cx="142" cy="48" r="22" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+              <circle cx="142" cy="48" r="11" fill="#ffd1dc"/>
+
+              <ellipse cx="100" cy="136" rx="48" ry="38" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+              <ellipse cx="100" cy="142" rx="28" ry="22" fill="#ffeef2"/>
+
+              <ellipse cx="100" cy="86" rx="54" ry="45" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+
+              <ellipse cx="64" cy="95" rx="10" ry="6" fill="#ff9ebb" opacity="0.75"/>
+              <ellipse cx="136" cy="95" rx="10" ry="6" fill="#ff9ebb" opacity="0.75"/>
+
+              <g id="duduEyesNormal">
+                <circle cx="77" cy="82" r="6" fill="#432837"/>
+                <circle cx="75" cy="80" r="2" fill="#ffffff"/>
+                <circle cx="123" cy="82" r="6" fill="#432837"/>
+                <circle cx="121" cy="80" r="2" fill="#ffffff"/>
+              </g>
+              <g id="duduEyesPleading" class="hidden">
+                <ellipse cx="77" cy="83" rx="7.5" ry="8" fill="#432837"/>
+                <circle cx="74" cy="80" r="3" fill="#ffffff"/>
+                <circle cx="80" cy="86" r="1.5" fill="#ffffff"/>
+                <ellipse cx="123" cy="83" rx="7.5" ry="8" fill="#432837"/>
+                <circle cx="120" cy="80" r="3" fill="#ffffff"/>
+                <circle cx="126" cy="86" r="1.5" fill="#ffffff"/>
+                <path d="M68 92 Q66 98 70 98 Q73 98 71 92 Z" fill="#90e0ef"/>
+              </g>
+              <g id="duduEyesExcited" class="hidden">
+                <path d="M70 84 Q77 75 84 84" fill="none" stroke="#432837" stroke-width="4" stroke-linecap="round"/>
+                <path d="M116 84 Q123 75 130 84" fill="none" stroke="#432837" stroke-width="4" stroke-linecap="round"/>
+              </g>
+
+              <ellipse cx="100" cy="91" rx="5" ry="3.5" fill="#5c424d"/>
+              <path id="duduMouth" d="M93 97 Q100 103 107 97" fill="none" stroke="#5c424d" stroke-width="3.5" stroke-linecap="round"/>
+
+              <ellipse class="dudu-arm-left" cx="50" cy="132" rx="14" ry="11" transform="rotate(-25 50 132)" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+              <ellipse class="dudu-arm-right" cx="150" cy="132" rx="14" ry="11" transform="rotate(25 150 132)" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+
+              <path d="M100 153 C100 153 84 143 84 133 C84 128 88 125 93 125 C96 125 99 127 100 129 C101 127 104 125 107 125 C112 125 116 128 116 133 C116 143 100 153 100 153 Z" fill="#ff7597" stroke="#5c424d" stroke-width="2.5"/>
+
+              <ellipse cx="78" cy="170" rx="13" ry="9" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+              <ellipse cx="122" cy="170" rx="13" ry="9" fill="#fffaf5" stroke="#5c424d" stroke-width="4"/>
+            </svg>
+          </div>
+        </div>
+
+        <h1 class="ask-title stagger-item" id="askTitle">
+          I have made a surprise for you... <br>
+          <span class="highlight-pink">Do you wanna see it?</span>
+        </h1>
+
+        <p class="ask-subtitle stagger-item" id="askSubtitle">
+          Just a little something I put together for your birthday. Promise it's worth a look!
+        </p>
+
+        <!-- Yes & Runaway No Buttons -->
+        <div class="ask-buttons-row stagger-item" id="askButtonsRow">
+          <button id="askYesBtn" class="clay-button primary pulse-animation">
+            <span>Yes, show me!</span>
+            <span class="btn-icon">💖</span>
+          </button>
+
+          <button id="askNoBtn" class="clay-button secondary runaway-no-btn">
+            <span>No</span>
+            <span class="btn-icon">🙈</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 1: THE DESIGNER ENVELOPE
+    ======================================================== -->
+    <section id="step1" class="page-section">
+      <div class="envelope-hero-content stagger-container">
+        <div class="badge-pill clay-badge floating-badge stagger-item">
+          <span>💌</span>
+          <span>For You, Sobi</span>
+          <span>✨</span>
+        </div>
+
+        <h1 class="landing-title stagger-item">
+          There is something <span class="highlight-pink">here</span> for you...
+        </h1>
+        <p class="landing-subtitle stagger-item">
+          I didn't want to just send a normal birthday text that gets lost in chats.
+          Tap the seal below to open your card. ✨
+        </p>
+
+        <!-- 3D Claymorphic Designer Envelope -->
+        <div class="envelope-wrapper stagger-item">
+          <div class="envelope-shadow"></div>
+          <div class="envelope-container" id="designerEnvelope">
+            <div class="envelope-back"></div>
+
+            <!-- The Card Inside -->
+            <div class="secret-card" id="secretCard">
+              <div class="card-glass-inner">
+                <div class="card-deco-stars">✦ ✧ ✦</div>
+                <div class="recipient-avatar">
+                  <div class="avatar-ring">
+                    <span class="avatar-emoji">🌟</span>
+                  </div>
+                </div>
+                <p class="card-dear">To My Favorite Person</p>
+                <h2 class="card-name">SOBI</h2>
+                <div class="card-date-chip">🗓️ 2nd December</div>
+                <p class="card-teaser">
+                  Happy Birthday! I put together a few little things here just to remind you how much you mean to me.
+                </p>
+                <div class="card-mini-ribbon">💖 Made With Love 💖</div>
+              </div>
+            </div>
+
+            <div class="envelope-front-left"></div>
+            <div class="envelope-front-right"></div>
+            <div class="envelope-pocket"></div>
+            <div class="envelope-flap" id="envelopeFlap"></div>
+
+            <div class="wax-seal" id="waxSeal" title="Click to open">
+              <div class="seal-inner">
+                <span class="seal-heart">💌</span>
+                <span class="seal-ring"></span>
+              </div>
+              <div class="seal-glow"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="envelope-action-bar stagger-item">
+          <button id="openEnvelopeBtn" class="clay-button primary pulse-animation">
+            <span class="btn-icon">💌</span>
+            <span class="btn-text">Open the envelope</span>
+          </button>
+          
+          <button id="proceedToDarkBtn" class="clay-button success hidden">
+            <span class="btn-text">Let's go inside</span>
+            <span class="btn-arrow">➜</span>
+          </button>
+        </div>
+
+        <p class="envelope-tip stagger-item">
+          <span class="tip-star">★</span> Tap button to open <span class="tip-star">★</span>
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 2: SHHH... DARK ROOM (TURN ON THE LIGHTS)
+    ======================================================== -->
+    <section id="step2" class="page-section">
+      <div class="dark-room-overlay stagger-container" id="darkRoomOverlay">
+        <div class="cosmic-sky">
+          <div class="twinkle-star star-1">✦</div>
+          <div class="twinkle-star star-2">★</div>
+          <div class="twinkle-star star-3">✦</div>
+          <div class="twinkle-star star-4">✧</div>
+          <div class="twinkle-star star-5">★</div>
+          <div class="twinkle-star star-6">✦</div>
+        </div>
+
+        <div class="dark-room-content">
+          <div class="whisper-badge liquid-glass stagger-item">
+            <span class="whisper-icon">🤫</span>
+            <span>Shhh... wait</span>
+          </div>
+
+          <h1 class="dark-title stagger-item">
+            Something is <span class="neon-flicker">hiding in here!</span>
+          </h1>
+          <p class="dark-subtitle stagger-item">
+            It's a bit dark right now... turn on the light to see what's waiting for you.
+          </p>
+
+          <div class="switch-station stagger-item">
+            <div class="hanging-lamp-cord">
+              <div class="cord-line"></div>
+              <div class="hanging-bulb-holder">
+                <div class="cute-bulb" id="cuteBulb">
+                  <div class="bulb-glass">
+                    <span class="bulb-face">🥺</span>
+                  </div>
+                  <div class="bulb-glow-aura"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="light-switch-wrapper">
+              <button id="lightSwitchBtn" class="clay-switch-btn" aria-label="Turn on the lights">
+                <div class="switch-content">
+                  <span class="switch-icon">💡</span>
+                  <span class="switch-text">Turn on the light</span>
+                </div>
+              </button>
+              <div class="switch-caption">✨ Click to light up the room ✨</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 3: HAPPY BIRTHDAY SOBI REVEAL
+    ======================================================== -->
+    <section id="step3" class="page-section">
+      <div class="birthday-reveal-hero stagger-container">
+        
+        <div class="fairy-lights-string stagger-item">
+          <div class="light-bulb bulb-pink"></div>
+          <div class="light-bulb bulb-gold"></div>
+          <div class="light-bulb bulb-lavender"></div>
+          <div class="light-bulb bulb-peach"></div>
+          <div class="light-bulb bulb-pink"></div>
+          <div class="light-bulb bulb-gold"></div>
+          <div class="light-bulb bulb-peach"></div>
+          <div class="light-bulb bulb-lavender"></div>
+        </div>
+
+        <div class="floating-balloon balloon-left balloon-pink">
+          <div class="balloon-string"></div>
+          <span class="balloon-text">💖</span>
+        </div>
+        <div class="floating-balloon balloon-right balloon-gold">
+          <div class="balloon-string"></div>
+          <span class="balloon-text">⭐</span>
+        </div>
+
+        <div class="party-header-card liquid-glass stagger-item">
+          <div class="date-crown-badge clay-badge">
+            <span>👑</span>
+            <span>2 DECEMBER • SOBI'S DAY</span>
+            <span>👑</span>
+          </div>
+
+          <h1 class="party-main-title">
+            <span class="title-sub">HAPPY</span>
+            <span class="title-bold gradient-text">BIRTHDAY SOBIIII!</span>
+          </h1>
+
+          <div class="date-special-callout">
+            <span class="date-pill">🗓️ 2nd December</span>
+            <span class="date-subtext">— Honestly one of my favorite days of the year —</span>
+          </div>
+
+          <p class="party-description">
+            There you go! I really hope this already made you smile a little. Ready to cut your birthday cake? 🎂
+          </p>
+
+          <div class="party-quick-buttons">
+            <button id="goToCakeBtn" class="clay-button primary bounce-idle">
+              <span>Bring out the cake</span>
+              <span class="btn-icon">🎂</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 4: DRAG-TO-CUT CAKE (WITH VISIBLE SPLIT SLICE) & WISH
+    ======================================================== -->
+    <section id="step4" class="page-section">
+      <div class="cake-ceremony-wrapper stagger-container">
+
+        <div class="section-badge clay-badge stagger-item">
+          <span>🍓 Cake Time 🍓</span>
+        </div>
+
+        <h2 class="section-title stagger-item">
+          Blow the candles & <span class="highlight-pink">cut the cake!</span>
+        </h2>
+        
+        <p class="section-subtitle stagger-item" id="cakeInstruction">
+          First, tap the candles (or click the button) to blow them out.
+        </p>
+
+        <!-- The 3D Birthday Cake Stage -->
+        <div class="cake-stage stagger-item" id="cakeStage">
+          <div class="cake-plate">
+            <div class="plate-inner-rim"></div>
+          </div>
+
+          <!-- Multi-tier Cake -->
+          <div class="birthday-cake" id="birthdayCake">
+            
+            <!-- Candles Array -->
+            <div class="candles-rack">
+              <div class="candle candle-1" data-id="1">
+                <div class="candle-flame"></div>
+                <div class="smoke-puff"></div>
+                <div class="candle-wick"></div>
+                <div class="candle-stick candle-pattern-pink"></div>
+              </div>
+              <div class="candle candle-2" data-id="2">
+                <div class="candle-flame"></div>
+                <div class="smoke-puff"></div>
+                <div class="candle-wick"></div>
+                <div class="candle-stick candle-pattern-gold"></div>
+              </div>
+              <div class="candle candle-3" data-id="3">
+                <div class="candle-flame"></div>
+                <div class="smoke-puff"></div>
+                <div class="candle-wick"></div>
+                <div class="candle-stick candle-pattern-peach"></div>
+              </div>
+              <div class="candle candle-4" data-id="4">
+                <div class="candle-flame"></div>
+                <div class="smoke-puff"></div>
+                <div class="candle-wick"></div>
+                <div class="candle-stick candle-pattern-pink"></div>
+              </div>
+            </div>
+
+            <!-- Main Cake Left/Center Body -->
+            <div class="cake-main-body" id="cakeMainBody">
+              <div class="cake-tier tier-top">
+                <div class="strawberry-decorations">
+                  <span>🍓</span><span>🤍</span><span>🍓</span><span>🤍</span><span>🍓</span>
+                </div>
+                <div class="frosting-drips">
+                  <div class="drip d1"></div>
+                  <div class="drip d2"></div>
+                  <div class="drip d3"></div>
+                </div>
+                <div class="tier-frosting-body">
+                  <span class="sobi-cake-piping">Sobi 💕</span>
+                </div>
+              </div>
+
+              <div class="cake-tier tier-bottom">
+                <div class="frosting-swirls">
+                  <span>🧁</span><span>✨</span><span>🧁</span><span>✨</span>
+                </div>
+              </div>
+
+              <!-- Exposed Inner Sponge & Cream Cross-Section (Visible when cut!) -->
+              <div class="cake-inside-layers" id="cakeInsideLayers">
+                <div class="sponge-layer s-pink"></div>
+                <div class="cream-layer"></div>
+                <div class="sponge-layer s-vanilla"></div>
+                <div class="jam-layer"></div>
+                <div class="sponge-layer s-pink"></div>
+              </div>
+            </div>
+
+            <!-- The Physical Cut Slice Wedge That Separates On The Plate! -->
+            <div class="cake-cut-slice-piece" id="cakeCutSlicePiece">
+              <div class="slice-top-crust">
+                <span class="slice-berry">🍓</span>
+              </div>
+              <div class="slice-side-layers">
+                <div class="sponge-layer s-pink"></div>
+                <div class="cream-layer"></div>
+                <div class="sponge-layer s-vanilla"></div>
+                <div class="jam-layer"></div>
+                <div class="sponge-layer s-pink"></div>
+              </div>
+            </div>
+
+            <!-- Vertical Drag-Cut Guide & Live Seam Progress -->
+            <div class="cut-guide-overlay hidden" id="cutGuideOverlay">
+              <div class="cut-dotted-line"></div>
+              <div class="cut-live-seam" id="cutLiveSeam"></div>
+              <div class="cut-arrow-hint">⬇ Drag knife down here</div>
+            </div>
+
+          </div>
+
+          <!-- Draggable Knife Dock (Moves freely anywhere on page with cursor!) -->
+          <div class="draggable-knife-dock hidden" id="knifeDock">
+            <div class="knife-grab-label" id="knifeGrabLabel">Pick me up & cut! 🔪</div>
+            <div class="draggable-knife" id="draggableKnife" title="Pick up knife and drag across the cake">
+              <div class="knife-blade">
+                <div class="blade-shine"></div>
+              </div>
+              <div class="knife-guard"></div>
+              <div class="knife-handle"></div>
+            </div>
+          </div>
+
+          <!-- Cut Progress Pill -->
+          <div class="cut-progress-pill hidden" id="cutProgressPill">
+            <span>Cutting cake...</span>
+            <div class="cut-bar-track">
+              <div class="cut-bar-fill" id="cutBarFill"></div>
+            </div>
+          </div>
+
+          <!-- Served Label -->
+          <div class="served-slice-plate hidden" id="servedSlice">
+            <div class="slice-saucer liquid-glass">
+              <span class="cut-slice-graphic">🍰</span>
+              <div class="slice-text">
+                <strong>First piece is for you! 🍓</strong>
+                <p>Save me a bite too 😉</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cake-control-panel stagger-item">
+          <button id="blowCandlesBtn" class="clay-button primary">
+            <span class="btn-icon">💨</span>
+            <span>Blow out candles</span>
+          </button>
+
+          <button id="makeWishBtn" class="clay-button gold-btn hidden">
+            <span class="btn-icon">🌟</span>
+            <span>Close your eyes & make a wish</span>
+          </button>
+        </div>
+
+        <!-- Wish Modal (Humanized & Meaningful) -->
+        <div class="wish-astral-modal hidden" id="wishModal">
+          <div class="wish-modal-card liquid-glass">
+            <div class="constellation-sparkle">✦ ✧ ✦</div>
+            <h3 class="wish-modal-title">Close your eyes, Sobi... 🌟</h3>
+            <p class="wish-modal-p">
+              Take a quiet second and think of one thing you really want for yourself this year. You can write it down here or just keep it in your heart.
+            </p>
+
+            <div class="wish-input-box" id="wishInputBox">
+              <input type="text" id="sobiWishInput" class="wish-text-input" placeholder="Write your wish here (optional)..." maxlength="90">
+              <button id="releaseLanternBtn" class="clay-button primary">
+                <span>Done, lock my wish 🏮✨</span>
+              </button>
+            </div>
+
+            <div class="wish-ritual-stage hidden" id="wishRitualStage">
+              <div class="rising-lantern" id="risingLantern">
+                <span class="lantern-emoji">🏮</span>
+              </div>
+              <div class="wish-timer-circle" id="wishTimer">4</div>
+              <p class="wish-substatus" id="wishStatus">Keep your eyes closed for a few seconds...</p>
+            </div>
+
+            <button id="finishWishBtn" class="clay-button success hidden">
+              <span>Wish done! Next page 💌 ➜</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 5: A CARD WHICH HOLDS MY FEELINGS
+    ======================================================== -->
+    <section id="step5" class="page-section">
+      <div class="feelings-section-wrapper stagger-container">
+        
+        <div class="section-badge clay-badge stagger-item">
+          <span>💌 From Me To You 💌</span>
+        </div>
+
+        <h2 class="section-title stagger-item">
+          A few things I <span class="highlight-pink">wanted to tell you</span>
+        </h2>
+        <p class="section-subtitle stagger-item">
+          Nothing fancy—just honest words from my side. (Turn the card over when you finish reading!)
+        </p>
+
+        <!-- Reversible 3D Liquid Glass Letter Card -->
+        <div class="feelings-flip-scene stagger-item" id="feelingsFlipScene">
+          <div class="feelings-flip-card" id="feelingsFlipCard">
+            
+            <!-- FRONT: Honest Human Letter -->
+            <div class="feelings-face feelings-front liquid-glass">
+              <div class="letter-top-deco">
+                <span class="ribbon-flower">🌸</span>
+                <span class="letter-tag">To Sobi • 2nd December</span>
+                <span class="ribbon-flower">🌸</span>
+              </div>
+
+              <div class="letter-body">
+                <p class="letter-salutation">Hey Sobiii,</p>
+                
+                <p class="letter-paragraph">
+                  Happy Birthday! Honestly, I'm not always great at saying everything out loud, so I thought I'd put it all here instead.
+                </p>
+
+                <p class="letter-paragraph">
+                  Having you around genuinely makes life feel lighter. Even on boring days or messy days, just talking to you makes everything feel okay again. You have such a good, warm heart, and half the time you don't even realize how much comfort you give to the people who care about you. 
+                  I still wish we get back to where we were, talking everyday, sharing things etc.. i just wish us back
+                </p>
+
+                <p class="letter-paragraph highlight-quote">
+                  “Anyways.. Thank you for being you, and for making normal everyday moments feel special without even trying.” ✨
+                </p>
+
+                <p class="letter-paragraph">
+                  I really hope this year is super kind to you. I hope you get everything you've been quietly working and hoping for, and I hope you stay smiling—not just today on 2nd December, but every normal day after this too.
+                </p>
+
+                <div class="letter-signoff">
+                  <span class="sign-tag">Always cheering for you,</span>
+                  <span class="sign-handwritten">With all my love 💕</span>
+                </div>
+              </div>
+
+              <div class="letter-flip-action">
+                <button id="flipToBackBtn" class="clay-button secondary cute-pill">
+                  <span>Turn card over -> 🔄</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- BACK: Honest P.S. Promise -->
+            <div class="feelings-face feelings-back liquid-glass">
+              <div class="ps-inner">
+                <div class="ps-badge">✨ A Promise For You ✨</div>
+                <h3 class="ps-title">Just remember this...</h3>
+                <p class="ps-message">
+                  No matter how busy things get or how much time goes by, you don't ever have to deal with anything all by yourself.
+                  No matter how far we are, no matter if we are still not talking to each other
+                  <br><br>
+                  Whenever you feel tired, stressed, or just want someone who genuinely listens—I'm always one call or text away. Not even a single thing existing can change my care and respect for uh
+                </p>
+                <div class="ps-signature">— Always there for you💖</div>
+
+                <button id="flipToFrontBtn" class="clay-button secondary cute-pill">
+                  <span>🔄 Flip back to letter</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="section-next-cta stagger-item">
+          <button id="goToMemoriesBtn" class="clay-button primary">
+            <span>Go to our memories page 📸</span>
+            <span class="btn-arrow">➜</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 6: MEMORIES LANE (POLAROID PHOTO GALLERY)
+    ======================================================== -->
+    <section id="step6" class="page-section">
+      <div class="memories-section-wrapper stagger-container">
+        
+        <div class="section-badge clay-badge stagger-item">
+          <span>📸 Our Moments 📸</span>
+        </div>
+
+        <h2 class="section-title stagger-item">
+          Moments I <span class="highlight-pink">never want to forget</span>
+        </h2>
+        <p class="section-subtitle stagger-item">
+          Tap on any photo to read the little note behind it.
+        </p>
+
+        <div class="polaroid-grid stagger-item" id="polaroidGrid">
+          
+          <!-- =========================================================================
+               📸 PHOTO 1: [ATTACH SOBI'S PHOTO 1 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi1.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-left" data-title="Besties ✨" data-note="Thats a pic saved with me, with ur closest ones.....">
+            <div class="washi-tape tape-pink"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/1.jpeg" alt="Sobi Photo 1" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">A Pic with Besties</span>
+                <span class="memory-tag">#1</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =========================================================================
+               📸 PHOTO 2: [ATTACH SOBI'S PHOTO 2 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi2.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-right" data-title="🌙" data-note="ahmmmmm.. ">
+            <div class="washi-tape tape-gold"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/2.jpeg" alt="Sobi Photo 2" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">AHMM🤭</span>
+                <span class="memory-tag">#2</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =========================================================================
+               📸 PHOTO 3: [ATTACH SOBI'S PHOTO 3 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi3.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-left-small" data-title="coooooll" data-note="huhh, were sitting with ur closest one here in this photo">
+            <div class="washi-tape tape-lavender"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/3.jpeg" alt="Sobi Photo 3" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">👉🏻👈🏻</span>
+                <span class="memory-tag">#03</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =========================================================================
+               📸 PHOTO 4: [ATTACH SOBI'S PHOTO 4 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi4.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-right-small" data-title="🥵" data-note="a photo of when we were gone to dmart, first time on day out">
+            <div class="washi-tape tape-peach"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/4.jpeg" alt="Sobi Photo 4" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">Hehe🥵</span>
+                <span class="memory-tag">#04</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =========================================================================
+               📸 PHOTO 5: [ATTACH SOBI'S PHOTO 5 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi5.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-left" data-title="best one" data-note="the best night, when we roamed around in roorkee, in different shops">
+            <div class="washi-tape tape-pink"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/5.jpeg" alt="Sobi Photo 5" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">😂😁</span>
+                <span class="memory-tag">#05</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =========================================================================
+               📸 PHOTO 6: [ATTACH SOBI'S PHOTO 6 HERE]
+               Replace src="..." with your photo file, e.g. src="sobi6.jpg"
+          ========================================================================= -->
+          <div class="polaroid-item tilt-right" data-title="🥺" data-note="the best day, the day we went on trip to roorkee">
+            <div class="washi-tape tape-gold"></div>
+            <div class="polaroid-frame">
+              <div class="polaroid-img-wrapper">
+                <img src="/img/6.jpeg" alt="Sobi Photo 6" class="polaroid-real-img">
+                <div class="polaroid-gloss-shine"></div>
+              </div>
+              <div class="polaroid-caption">
+                <span class="caption-text">Way to most memorable trip🥺</span>
+                <span class="memory-tag">#06</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="polaroid-modal hidden" id="polaroidModal">
+          <div class="polaroid-modal-backdrop" id="modalBackdrop"></div>
+          <div class="polaroid-modal-card liquid-glass">
+            <button class="modal-close-btn" id="closeModalBtn">✕</button>
+            <div class="modal-preview-img" id="modalImgContainer"></div>
+            <h3 class="modal-title" id="modalTitle">Memory</h3>
+            <p class="modal-note" id="modalNote">Note...</p>
+          </div>
+        </div>
+
+        <div class="section-next-cta stagger-item">
+          <button id="goToGiftsBtn" class="clay-button primary">
+            <span>Wait, there's more for you 🎁</span>
+            <span class="btn-arrow">➜</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         PAGE 7: THE KEEPSAKE FINALE (COUPONS + OPEN WHEN + JAR + SKY CONSTELLATION)
+    ======================================================== -->
+    <section id="step7" class="page-section">
+      <div class="surprises-section-wrapper stagger-container">
+        
+        <div class="section-badge clay-badge stagger-item">
+          <span>🎁 Something You Can Actually Keep 🎁</span>
+        </div>
+
+        <h2 class="section-title stagger-item">
+          A few little things <span class="highlight-pink">just for you, Sobi</span>
+        </h2>
+        <p class="section-subtitle stagger-item">
+          Save this page. Use these coupons whenever you want, open the notes whenever you need them, and light up your sky at the bottom.
+        </p>
+
+        <!-- 1. 3 GOLDEN COUPONS FOR HIM -->
+        <div class="vault-block liquid-glass stagger-item">
+          <div class="vault-block-header">
+            <span class="vault-icon">🎟️</span>
+            <h3>3 Birthday Coupons (Tap to open)</h3>
+            <p>Whenever you want to claim any of these, just ask me—no excuses, no expiry date.</p>
+          </div>
+
+          <div class="coupons-trio-grid">
+            <div class="golden-coupon" data-coupon="1">
+              <div class="coupon-cover">
+                <span class="cover-sparkle">✨</span>
+                <strong>COUPON #01</strong>
+                <small>Tap to open</small>
+              </div>
+              <div class="coupon-revealed">
+                <div class="coupon-top-tag">🎟️ FOR SOBI • NO EXPIRY</div>
+                <h4>Ask Me For Anything</h4>
+                <p>Use this to ask me for literally anything—your favorite food, a random treat you've been wanting, or a favor. I won't say no.</p>
+                <span class="coupon-footer-stamp">Anytime you want ✨</span>
+              </div>
+            </div>
+
+            <div class="golden-coupon" data-coupon="2">
+              <div class="coupon-cover">
+                <span class="cover-sparkle">🌙</span>
+                <strong>COUPON #02</strong>
+                <small>Tap to open</small>
+              </div>
+              <div class="coupon-revealed">
+                <div class="coupon-top-tag">🎟️ FOR SOBI • NO EXPIRY</div>
+                <h4>Your Day, Your Rules</h4>
+                <p>You pick where we go, what we eat, what movie or playlist is on. Zero complaints from me for the whole day.</p>
+                <span class="coupon-footer-stamp">100% your call ✨</span>
+              </div>
+            </div>
+
+            <div class="golden-coupon" data-coupon="3">
+              <div class="coupon-cover">
+                <span class="cover-sparkle">📞</span>
+                <strong>COUPON #03</strong>
+                <small>Tap to open</small>
+              </div>
+              <div class="coupon-revealed">
+                <div class="coupon-top-tag">🎟️ FOR SOBI • NO EXPIRY</div>
+                <h4>Late Night Call Pass</h4>
+                <p>Can't sleep, feeling low, or just wanna talk about random stuff at 2 AM? Use this—I'm picking up, always.</p>
+                <span class="coupon-footer-stamp">Always here ✨</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. "OPEN WHEN..." LETTERS + JAR OF REMINDERS -->
+        <div class="surprises-dual-grid stagger-item">
+
+          <div class="surprise-column liquid-glass">
+            <div class="column-header">
+              <span class="col-icon">✉️</span>
+              <h3>Open when you need it</h3>
+              <p>Keep these for the days ahead.</p>
+            </div>
+
+            <div class="open-when-list">
+              <button class="open-when-btn clay-button secondary" data-ow-title="Open when you're having a bad day 🌧️" data-ow-msg="Hey, take a breath. I know today might feel annoying or tiring, and it's okay to feel off sometimes. Just don't forget one bad day doesn't change how great you are. Text me if you want to vent or get distracted—I'm here.">
+                <span>🌧️ Open when you have a bad day</span>
+              </button>
+              <button class="open-when-btn clay-button secondary" data-ow-title="Open when you doubt yourself 💭" data-ow-msg="You've handled so many tough days already without giving up, even when nobody knew how hard it was. Give yourself some credit. You're doing way better than you think, and I'm really proud of you.">
+                <span>💭 Open when you doubt yourself</span>
+              </button>
+              <button class="open-when-btn clay-button secondary" data-ow-title="Open when you just need a smile 😊" data-ow-msg="Just wanted to remind you that out here, someone genuinely smiles just thinking about your dumb jokes and how nice it is to have you around. Hope that made you smile a little too.">
+                <span>😊 Open when you need a smile</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="surprise-column liquid-glass">
+            <div class="column-header">
+              <span class="col-icon">🍯</span>
+              <h3>Little things I love about you</h3>
+              <p>Tap the jar whenever you want a reminder.</p>
+            </div>
+
+            <div class="wish-jar-stage">
+              <div class="clay-glass-jar" id="clayGlassJar">
+                <div class="jar-cork"></div>
+                <div class="jar-glass-body">
+                  <div class="jar-stars-swirl">
+                    <span class="jar-star j1">⭐</span>
+                    <span class="jar-star j2">🌟</span>
+                    <span class="jar-star j3">✨</span>
+                    <span class="jar-star j4">💖</span>
+                    <span class="jar-star j5">⭐</span>
+                  </div>
+                  <div class="jar-label">For Sobi 💕</div>
+                </div>
+              </div>
+
+              <div class="drawn-reason-card" id="drawnReasonCard">
+                <div class="reason-sparkle">★ Little Note ★</div>
+                <p class="reason-text" id="reasonText">
+                  "Tap the jar to read a little reminder..."
+                </p>
+              </div>
+            </div>
+
+            <button id="drawReasonBtn" class="clay-button secondary">
+              <span>Pick a star ⭐</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- 3. CREATIVE FINALE: INTERACTIVE NIGHT SKY CONSTELLATION ("SOBI") + DOWNLOADABLE KEEPSAKE -->
+        <div class="grand-finale-card liquid-glass stagger-item">
+          <div class="constellation-header">
+            <span class="vault-icon">🌌</span>
+            <h3 class="finale-title">Light up your night sky, Sobi ✨</h3>
+            <p class="constellation-hint" id="constellationHint">
+              Tap anywhere inside the sky below to release lanterns and light up the stars... (0 / 8 stars lit)
+            </p>
+          </div>
+
+          <!-- Interactive Starry Canvas Box -->
+          <div class="sky-canvas-box">
+            <canvas id="sobiSkyCanvas"></canvas>
+            <div class="sky-caption-badge" id="skyCompleteMsg">
+              ✨ Even in the darkest night, you'll always shine like this to me — Happy Birthday Sobi! 💖
+            </div>
+          </div>
+
+          <p class="finale-subtitle">
+            Your wish—<em id="savedWishDisplay">"safe in your heart"</em>—is up there tonight. 
+            You can also save a little birthday keepsake card on your device so you never lose it.
+          </p>
+
+          <div class="finale-buttons">
+            <button id="downloadKeepsakeBtn" class="clay-button primary pulse-animation">
+              <span>📸 Save Birthday Keepsake Card</span>
+            </button>
+            <button id="restartJourneyBtn" class="clay-button cute-pill secondary">
+              <span>🔄 Start from the beginning</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- "Open When..." Modal -->
+  <div class="polaroid-modal hidden" id="openWhenModal">
+    <div class="polaroid-modal-backdrop" id="owBackdrop"></div>
+    <div class="polaroid-modal-card liquid-glass ow-modal-card">
+      <button class="modal-close-btn" id="closeOwBtn">✕</button>
+      <div class="ow-envelope-icon">💌</div>
+      <h3 class="modal-title" id="owTitle">Open When...</h3>
+      <p class="ow-body" id="owBody">Message...</p>
+      <div class="ow-sign">— Always here for you 💖</div>
+    </div>
+  </div>
+
+  <!-- Interactive Sparkle Cursor -->
+  <div class="magic-cursor" id="magicCursor"></div>
+
+  <!-- Notification Toast -->
+  <div class="sweet-toast" id="sweetToast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
